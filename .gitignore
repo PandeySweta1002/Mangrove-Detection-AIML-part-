@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Big input data (GitHub rejects files over 100 MB)
+*.zip
+tiles_naigao/
+dataset/
+train/
+valid/
+test/
+
+# Extracted and annotated images inside every results folder
+mangrove_results*/images/
+mangrove_results*/annotated/
+
+# Jupyter and system files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
